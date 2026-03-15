@@ -1,0 +1,2 @@
+Conexão com PostgreSQL bem-sucedida!
+Dados inseridos com sucesso!

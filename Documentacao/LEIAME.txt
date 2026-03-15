@@ -1,0 +1,16 @@
+# Pipeline de execução dados de fundos imobiliários extraídos do Funds Explorer
+
+
+# Esse pipeline consiste na execução de um script python que realizar um web scrapping com selenium em um site de fundos imobiliários.
+
+# Criei um arquivo exe_acessa_site.bat para configurar a execução através do agendador de tarefas do Windows;
+
+# Na pasta requirements.txt estão todas as bibliotecas necessárias para a execução do código, não se preocupe com o pip install, ele já está no arquivo .bat;
+
+# O arquivo acessa_site.py realiza a tarefa de abrir o navegador, extrair os dados, alguns tratamentos necessários, e o insert das informações no meu Data Warehouse;
+
+# O SGBD utilizado foi o PgAdmin (Postgres) e o insert dos dados estão no final do arquivo acessa_site.py;
+
+# Diariamente o pipeline é executado e os dados são empilhados no meu ambiente do postgres e no final gera um arquivo de LOG me informando se deu certo ou não.
+
+# Após isso, criei um painel utilizando a ferramenta de Data Visualization Tableau Desktop, através da versão gratuita fornecida pela Tableau & Salesforce.
